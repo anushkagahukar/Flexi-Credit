@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 90%;
+  margin: 20px auto;
+  border: 2px solid #285426;
+}
+
+header {
+  background-color: #27246a;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  font-size: 1.5em;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  background-color: #3d753b;
+  flex-wrap: wrap;
+}
+
+nav ul li {
+  padding: 10px 20px;
+  color: #fff;
+  border-left: 1px solid #999;
+}
+
+nav ul li:first-child {
+  border-left: none;
+}
+
+.main {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.left,
+.right {
+  width: 20%;
+  background-color: #4f1b1b;
+  padding: 20px;
+  text-align: center;
+}
+
+.content {
+  width: 60%;
+  background-color: #3c3a3a;
+  padding: 20px;
+  text-align: justify;
+}
+
+footer {
+  background-color: #437d46;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}
+
+/* 📱 Mobile View */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .main {
+    flex-direction: column;
+  }
+
+  .left,
+  .right,
+  .content {
+    width: 100%;
+  }
+}
+
+/* 📱 Tablets (portrait) */
+@media (min-width: 601px) and (max-width: 992px) {
+  .left,
+  .right {
+    width: 25%;
+  }
+
+  .content {
+    width: 50%;
+  }
+
+  nav ul li {
+    padding: 10px;
+  }
+}
+
+/* 💻 Laptop/Desktop — default already handled */
